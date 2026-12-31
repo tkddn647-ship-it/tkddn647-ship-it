@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="권상우 Sangwoo Kwon — AX · 자율주행 SW">
+  <defs>
+    <radialGradient id="glow" cx="0.8" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#38d9c0" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#38d9c0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c232b" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0c0f" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#0a0c0f" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0a0c0f" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .eb{font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#38d9c0;letter-spacing:3px}
+      .nm{font:800 64px 'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;fill:#e9edf1;letter-spacing:-2px}
+      .en{font:600 20px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6f7a85}
+      .tg{font:600 21px 'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;fill:#a7b1bb}
+      .ac{fill:#38d9c0}
+      .beam{stroke:#38d9c0;stroke-opacity:.5;stroke-width:1.2}
+      .sweep{transform-origin:930px 150px;animation:spin 7s linear infinite}
+      @keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="#0a0c0f"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow)"/>
+
+  <!-- lidar scan motif: track walls as point clouds around a car -->
+  <g fill="#38d9c0">
+    <g opacity=".85">
+      <circle cx="800" cy="70" r="2"/><circle cx="830" cy="62" r="2"/><circle cx="862" cy="57" r="2"/><circle cx="895" cy="55" r="2"/>
+      <circle cx="928" cy="55" r="2"/><circle cx="961" cy="57" r="2"/><circle cx="994" cy="61" r="2"/><circle cx="1026" cy="68" r="2"/>
+      <circle cx="1056" cy="80" r="2"/><circle cx="1082" cy="97" r="2"/><circle cx="1100" cy="120" r="2"/><circle cx="1108" cy="146" r="2"/>
+      <circle cx="1104" cy="172" r="2"/><circle cx="1088" cy="196" r="2"/><circle cx="1062" cy="213" r="2"/>
+      <circle cx="790" cy="230" r="2"/><circle cx="822" cy="236" r="2"/><circle cx="856" cy="240" r="2"/><circle cx="890" cy="241" r="2"/>
+      <circle cx="924" cy="241" r="2"/><circle cx="958" cy="239" r="2"/><circle cx="992" cy="235" r="2"/><circle cx="1024" cy="227" r="2"/>
+    </g>
+    <g opacity=".45">
+      <circle cx="840" cy="110" r="1.6"/><circle cx="872" cy="104" r="1.6"/><circle cx="905" cy="101" r="1.6"/><circle cx="938" cy="101" r="1.6"/>
+      <circle cx="971" cy="104" r="1.6"/><circle cx="1002" cy="111" r="1.6"/><circle cx="1028" cy="124" r="1.6"/><circle cx="1044" cy="144" r="1.6"/>
+      <circle cx="1040" cy="166" r="1.6"/><circle cx="1022" cy="182" r="1.6"/><circle cx="996" cy="192" r="1.6"/>
+      <circle cx="840" cy="190" r="1.6"/><circle cx="872" cy="196" r="1.6"/><circle cx="905" cy="199" r="1.6"/><circle cx="938" cy="199" r="1.6"/><circle cx="968" cy="197" r="1.6"/>
+    </g>
+  </g>
+  <!-- racing line -->
+  <path d="M770 150 C 840 150, 880 150, 930 150 S 1050 140, 1070 150 S 1050 205, 990 214" fill="none" stroke="#38d9c0" stroke-width="2" stroke-dasharray="6 6" opacity=".55"/>
+  <!-- car + sweeping beam -->
+  <g class="sweep">
+    <line class="beam" x1="930" y1="150" x2="1060" y2="95"/>
+    <line class="beam" x1="930" y1="150" x2="1075" y2="125" stroke-opacity=".3"/>
+  </g>
+  <rect x="916" y="142" width="28" height="16" rx="4" fill="#e9edf1"/>
+  <circle cx="930" cy="150" r="3" fill="#0a0c0f"/>
+
+  <rect width="1200" height="260" rx="18" fill="url(#fade)" opacity=".55"/>
+
+  <text x="64" y="74" class="eb">PORTFOLIO · AX &amp; AUTONOMOUS DRIVING SW</text>
+  <text x="60" y="146" class="nm">권상우</text>
+  <text x="278" y="146" class="en">Sangwoo Kwon</text>
+  <text x="64" y="194" class="tg">센서와 주행 데이터를 <tspan class="ac">다시 재서 원인을 찾고</tspan>,</text>
+  <text x="64" y="224" class="tg">그 과정을 <tspan class="ac">AI로 자동화</tspan>하는 엔지니어입니다.</text>
+</svg>
